@@ -1,17 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rileyburrelldevelopment.com/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/about/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/accessibility/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/android/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/developer/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/echopath/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/faq/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/features/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/ios/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/navigation/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/privacy/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/scene-detection/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/support/</loc></url>
-  <url><loc>https://rileyburrelldevelopment.com/terms/</loc></url>
+  <url><loc>https://rileyburrelldevelopment.com/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/about/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/accessibility/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/echopath/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/features/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/privacy/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/support/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/terms/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/whats-new/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/press/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://rileyburrelldevelopment.com/getting-started/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

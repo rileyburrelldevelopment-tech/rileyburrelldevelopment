@@ -93,3 +93,11 @@ overlay?.querySelectorAll('a').forEach((link) => link.addEventListener('click', 
   const cleanPath = path.slice(0, -'index.html'.length);
   window.history.replaceState(null, '', cleanPath + window.location.search + window.location.hash);
 })();
+
+// Keep the footer copyright year current, for example "2026–2027".
+(() => {
+  const year = new Date().getFullYear();
+  document.querySelectorAll('[data-copyright-year]').forEach((el) => {
+    if (year > 2026) el.textContent = `2026–${year}`;
+  });
+})();
